@@ -69,6 +69,21 @@ Get-Content .\MBSim-v<version>-portable-windows-x64.zip.sha256
 
 `Get-FileHash`가 출력한 해시가 `.sha256` 파일의 값과 일치해야 합니다.
 
+## 동영상 튜토리얼
+
+- [YouTube 전체 재생목록](https://www.youtube.com/playlist?list=PLNtuXeAPBIYA)
+
+- [MBSim Tutorial 00 | Why I Built MBSim for Modbus Testing](https://youtu.be/QhpuGjzML3Q)
+- [MBSim Tutorial 01 | What Is MBSim? Main Interface Overview](https://youtu.be/kVDtZQTBc_s)
+- [MBSim Tutorial 02 | Quick Start: Your First Modbus TCP Instance](https://youtu.be/H5tSPucHGIk)
+- [MBSim Tutorial 03 | Modbus TCP/RTU and Multi-Instance Management](https://youtu.be/cJW0Z-s2L_g)
+- [MBSim Tutorial 04 | Excel Register Map Workflow and Validation](https://youtu.be/vp0amU8ut64)
+- [MBSim Tutorial 05 | Data Points and Table, 2D, and 3D Views](https://youtu.be/hFtLsUkMAAU)
+- [MBSim Tutorial 06 | Modbus Read/Write, Data Conversion, and Endianness](https://youtu.be/j53J_otHfm4)
+- [MBSim Tutorial 07 | Runtime Fault Injection and Exception Testing](https://youtu.be/ruIy653ka1A)
+- [MBSim Tutorial 08 | Six Simulation Modes: Manual to Expression](https://youtu.be/K5NgG954NWY)
+- [MBSim Tutorial 09 | Languages, Versions, Manuals, and Release Channels](https://youtu.be/baOirjKczIg)
+
 ## 라이선스와 후원
 
 MBSim 자체 애플리케이션 코드와 문서는 무료로 사용할 수 있는 독점 소프트웨어로

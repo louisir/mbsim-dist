@@ -66,6 +66,21 @@ Get-Content .\MBSim-v<version>-portable-windows-x64.zip.sha256
 
 `Get-FileHash` 輸出的雜湊值應與 `.sha256` 檔案中的值一致。
 
+## 影片教學
+
+- [YouTube 完整播放清單](https://www.youtube.com/playlist?list=PLNtuXeAPBIYA)
+
+- [MBSim Tutorial 00 | Why I Built MBSim for Modbus Testing](https://youtu.be/QhpuGjzML3Q)
+- [MBSim Tutorial 01 | What Is MBSim? Main Interface Overview](https://youtu.be/kVDtZQTBc_s)
+- [MBSim Tutorial 02 | Quick Start: Your First Modbus TCP Instance](https://youtu.be/H5tSPucHGIk)
+- [MBSim Tutorial 03 | Modbus TCP/RTU and Multi-Instance Management](https://youtu.be/cJW0Z-s2L_g)
+- [MBSim Tutorial 04 | Excel Register Map Workflow and Validation](https://youtu.be/vp0amU8ut64)
+- [MBSim Tutorial 05 | Data Points and Table, 2D, and 3D Views](https://youtu.be/hFtLsUkMAAU)
+- [MBSim Tutorial 06 | Modbus Read/Write, Data Conversion, and Endianness](https://youtu.be/j53J_otHfm4)
+- [MBSim Tutorial 07 | Runtime Fault Injection and Exception Testing](https://youtu.be/ruIy653ka1A)
+- [MBSim Tutorial 08 | Six Simulation Modes: Manual to Expression](https://youtu.be/K5NgG954NWY)
+- [MBSim Tutorial 09 | Languages, Versions, Manuals, and Release Channels](https://youtu.be/baOirjKczIg)
+
 ## 軟體授權和打賞
 
 MBSim 自身的應用程式碼和文件採用專有免費軟體授權。你可以免費下載、安裝並使用官方
